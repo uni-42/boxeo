@@ -1,1 +1,413 @@
 # boxeo
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+
+
+    
+    
+
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Big Shot Boxing Unblocked</title>
+    <meta name="description" content="Big Shot Boxing game Unblocked Play instantly in fullscreen browser, no downloads, no ads. Explore and enjoy various gaming experiences now!">
+  <meta name="robots" content="index, follow">			
+<meta name="author" content="Big Shot Boxing Games Team">			
+<meta name="publisher" content="Big Shot Boxing Games Team">			
+    <style type="text/css">
+.report-modal {
+  display: none;
+  position: fixed;
+  z-index: 20;
+  padding-top: 100px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgb(0,0,0);
+  background-color: rgba(0,0,0,0.4);
+}
+.report-modal-content {
+  background-color: #fefefe;
+  color: #000;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #888;
+  max-width: 320px;
+}
+.close {
+  color: #aaaaaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+.close:hover,.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+.report-label {
+  padding: 0 10px;
+  margin-right: 5px;
+  border-radius: 15px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+</style>
+    <link rel="stylesheet" type="text/css" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../css/jquery-comments.css">
+    <link rel="stylesheet" type="text/css" href="../css/user.css">
+    <link rel="stylesheet" type="text/css" href="../css/style.css">
+    <link rel="stylesheet" type="text/css" href="../css/custom.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <!-- Font Awesome icons (free version)-->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+
+</head>
+  <body id="page-top" style="background: url('../images/background1.png'); background-size: cover;">
+
+
+<!-- Navigation-->
+    <nav class="navbar navbar-expand-lg navbar-dark top-nav" id="mainNav">
+      <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <a class="navbar-brand js-scroll-trigger" href="/">
+          <!-- <img src="#" width="70" height="35" class="" alt=" logo"> -->
+          <strong></strong>
+        </a>
+
+
+        <div class="navbar-collapse collapse" id="nav-menu">
+
+    
+
+        </div>
+        <div class="d-none d-lg-block">
+      
+
+
+            <ul class="navbar-nav">
+              
+                <li class="nav-item "><a class="nav-link " href="/category/popular.html">Popular</a></li>               
+                <li class="nav-item "><a class="nav-link " href="/category/car.html">Car</a></li>            
+                <li class="nav-item "><a class="nav-link " href="/category/sports.html">Sports</a></li>            
+
+
+              </ul>
+
+
+
+        </div>
+      </div>
+    </nav>    
+
+
+
+
+
+
+
+
+
+
+<div class="container">
+
+
+
+<div class="row">
+
+      <div class="banner-ad-wrapper">
+        <div class="banner-ad-content" style="padding: 20px; text-align: center;"><!-- ADS1 -->
+
+</div>
+      </div>
+
+
+      <div class="col-md-9">
+            <div class="game-container">
+              <div class="game-content" data-id="169">
+                <div id="allow_mobile_version"></div>     
+               <!-- 
+                <div id="mobile-play" style="display: none;">
+                  <div class="mobile-thumb-play">
+                    <img src="#">
+                  </div>
+                  <div id="mobile-play-btn">
+                    <i class="bi bi-play-circle-fill"></i>
+                  </div>
+                </div> -->
+
+
+
+                <div class="game-iframe-container" id="game-player">
+                  <div id="mobile-back-button" draggable="true">
+                    <i class="bi bi-x-circle-fill"></i>
+                  </div>
+                  <iframe class="game-iframe" id="game-area" src="https://jamestore214.github.io/g16/class-529" width="480" height="800" scrolling="none" frameborder="0" allowfullscreen=""></iframe>
+                </div>
+              </div>
+
+
+              <div class="game-info">
+                <div class="header-left">
+                  <h1 class="single-title">Big Shot Boxing TopVAZ</h1>
+
+
+                </div>
+                <div class="header-right">
+
+
+                  <div class="b-action2">
+              
+                    <a href="#" onclick="open_fullscreen()" class="btn btn-capsule"><i class="bi bi-arrows-fullscreen b-icon"></i>Fullscreen</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+      </div><!-- end col-9 -->
+      
+
+
+
+
+
+      <div class="col-md-3 ">
+
+        <div align="center">
+
+            <div class="banner-ad-content" style=" text-align: center;"><!-- ADS2 -->
+
+
+
+</div>
+
+
+
+        </div>
+      </div>
+
+
+
+  </div>
+
+
+    <div class="banner-ad-wrapper">
+      <div class="banner-ad-content" style="padding: 20px; text-align: center;"><!-- ADS3 -->
+
+</div>
+    </div>
+
+
+
+
+
+
+  
+
+
+ games section -->
+
+  <h3 class="section-title">Popular games</h3>
+  <div class="row grid-container">
+  
+
+
+    
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-356.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-356.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-29.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-29.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-416.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-416.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-438.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-438.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-417.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-417.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-436.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-436.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-633.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-633.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-358.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-358.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-522.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-522.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-468.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-468.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-419.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-419.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+<div class="col-lg-2 col-md-4 col-6 grid-3">
+  <a href="/go/class-359.html">
+  <div class="game-item">
+    <div class="list-game">
+      <div class="list-thumbnail"><img src="https://unblockedgames66-online.github.io/img/class-359.png" class="lazyload"></div>
+    </div>
+  </div>
+  </a>
+</div>
+
+
+
+
+
+  </div> 
+
+  <!-- end Poplular -->
+
+
+
+
+
+
+
+
+
+
+</div> <!-- end container -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <div class="footer-copyright py-4">
+    <div class="container">
+      UNBLOCKED GAMES    <span class="dsb-panel">
+         <a href="/dmca.html">DMCA</a>      </span>
+    </div>
+  </div>
+
+
+
+  <script type="text/javascript" src="../js/jquery-3.6.2.min.js"></script>
+  <script type="text/javascript" src="../js/lazysizes.min.js"></script>
+  <script type="text/javascript" src="../js/popper.min.js"></script>
+  <script type="text/javascript" src="../js/bootstrap.min.js"></script>
+
+
+  <script type="text/javascript" src="../js/script.js"></script>
+  <script type="text/javascript" src="../js/custom.js"></script>
+
+
+
+
+
+  
+</body></html>
